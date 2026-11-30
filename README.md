@@ -1,4 +1,4 @@
-# ACIT3495_Group17
+# ACIT3495_Group2
 
 ## Data Collection and Analytics System Breakdown
 
@@ -33,7 +33,7 @@
 * Docker installed
 * Clone the Repo:
 ```bash
-git clone [<repo-url>](https://github.com/HsuSteven/ACIT3495_Group17.git)
+git clone [<repo-url>](https://github.com/HsuSteven/ACIT3495_Group2.git)
 cd ACIT3495_Group17
 ```
 ---
