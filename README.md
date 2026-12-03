@@ -19,49 +19,38 @@
 - Reads data from MySQL
 - Calculates analytics -> stores in MongoDB
 
-**MySql DB**
+**MySQL DB**
 - Stores raw data
 
-## Architecture Diagram
-<img width="856" height="577" alt="image" src="https://github.com/user-attachments/assets/314ae71a-1b9e-416c-8104-2d73f103c714" />
-
-# Deployment Instructions
+# Cloud Deployment Instructions (AKS)
 
 ---
 
 ## 1. Prerequisites
-* Docker installed
-* Clone the Repo:
+- Azure CLI (`az`) and `kubectl` installed
+- Clone the Repo:
 ```bash
-git clone [<repo-url>](https://github.com/HsuSteven/ACIT3495_Group2.git)
-cd ACIT3495_Group17
+git clone [https://github.com/HsuSteven/ACIT3495_Group2.git](https://github.com/HsuSteven/ACIT3495_Group2.git)
+cd ACIT3495_Group2
 ```
----
+## 2. Connect to AKS
 
-## 2. Environment Configuration
-Create a `.env` file in the project root directory alongside `compose.yaml`:
+`az aks get-credentials --resource-group acit3495-aks_group --name acit3495-aks --overwrite-existing`
 
-```env
-SESSION_SECRET=my_super_secret_session_key_12345
-MYSQL_PASSWORD=acit3495
-MONGO_INITDB_ROOT_PASSWORD=acit3495
-```
-## 3. Use App
+## 3. Deploy App
+
 Launch:
-```bash
-docker compose up --build -d
-```
-Inspect Logs:
-```bash
-docker compose logs -f analytics
-```
-Teardown (Keep volumes):
-```bash
-docker compose down
-```
+`kubectl apply -f k8s/`
 
-Teardown (Remove volumes):
-```bash
-docker compose down -v
-```
+Check Pods &  IPs:
+`kubectl get pods`
+`kubectl get services`
 
+Check Autoscaler:
+`kubectl get hpa -w`
+
+Run Load Test (k6):
+`k6 run loadtest.js`
+
+Teardown:
+`kubectl delete -f k8s/`
