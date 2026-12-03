@@ -1,0 +1,180 @@
+apiVersion: v1
+items:
+- apiVersion: v1
+  data:
+    AUTH_URL: http://auth:8000
+    MONGO_COLLECTION: grade_analytics
+    MONGO_DATABASE: db
+    MONGO_URI: mongodb://bcit:acit3495@mongo:27017/db?authSource=admin
+    MYSQL_DATABASE: db
+    MYSQL_HOST: mysql
+    MYSQL_PORT: "3306"
+    MYSQL_USER: bcit
+    POLL_INTERVAL_SECONDS: "5"
+  kind: ConfigMap
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"v1","data":{"AUTH_URL":"http://auth:8000","MONGO_COLLECTION":"grade_analytics","MONGO_DATABASE":"db","MONGO_URI":"mongodb://bcit:acit3495@mongo:27017/db?authSource=admin","MYSQL_DATABASE":"db","MYSQL_HOST":"mysql","MYSQL_PORT":"3306","MYSQL_USER":"bcit","POLL_INTERVAL_SECONDS":"5"},"kind":"ConfigMap","metadata":{"annotations":{},"name":"app-config","namespace":"default"}}
+    creationTimestamp: "2026-11-29T23:10:03Z"
+    name: app-config
+    namespace: default
+    resourceVersion: "7662"
+    uid: e4a8727f-be54-4be5-a998-102a4017e1fa
+- apiVersion: v1
+  data:
+    ca.crt: |
+      -----BEGIN CERTIFICATE-----
+      MIIE6DCCAtCgAwIBAgIQDWJPxmxPPfqnssQrWxxR8zANBgkqhkiG9w0BAQsFADAN
+      MQswCQYDVQQDEwJjYTAgFw0yNjExMjkyMjM1MDJaGA8yMDU2MTEyOTIyNDUwMlow
+      DTELMAkGA1UEAxMCY2EwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoICAQCq
+      +a/kiFEqrX2tZrHJq37BbKl4Hy83ierQXDk95Z+d9kyNRI21u/e5ekQxH6C6KTW/
+      fB4yvrU9ayHovH0DENrZc2huHu88NoYPWyRNJA5bV5cre9Gvb7xR7/rFuLGspQbe
+      iyOMZgYJ5KedRESIdHY6UQyRvMPHTmBdLEOi9OFzbY/SpumoopchlKlIrK8EB/+v
+      NdVCWNwMMjyOFPLsfvy51JC5buNapyWFvT6xaqL5Eu88/MVaXVD28ywu03dxWy0r
+      tDzkjOnZuSpTQ8I+SZxX7hARsSDu3LzZv3D4NUiSWENoVNkx3G1x9xuJpp7w3sOT
+      7Wq8UvTLDKiAdmZ71PwCH87+74v5llA5DNITJFUR3L8g+kNaY6MZ9gZjkFfvRTrU
+      ec6m3GM0uxaXunyOxSd1K2dGWojSBfPIDYNoTV018wsPb/8w4gl3DQWGtX+7sMVx
+      Zhk/xWrPCHWFOuRHHi2/PtBcUFOTBZsugTmhMuNTrzsPhXneu83xcaYus53T+WXr
+      L+KCWYReIcpxqZ6pi5MmSqx4pdA/38KueDFJsS/EvUbY/m0Pn03aLqsZOb8sgi7j
+      PNW/ny6AA/FeKr2JsARmsn3wn5GFA8xm1NDEytSrNK3FyS1IHg+IKj8BJQA0Czpt
+      XDIFVplQqcP1FeILfZ4NPRnaPzCTIB50j2aTZd1HPQIDAQABo0IwQDAOBgNVHQ8B
+      Af8EBAMCAqQwDwYDVR0TAQH/BAUwAwEB/zAdBgNVHQ4EFgQUYup1KM2JIm+Rwy5u
+      L8OSPV8EXT0wDQYJKoZIhvcNAQELBQADggIBAJGBvlhx7THxtXuoctxfRhSw9b4d
+      AXTlvHnB9CoJpFWt/ep0zpTkd4PIlsTqlI+qT671+PewgvL3eyMlauS914GlYYVS
+      vz8b2LVwzagmRJoas7iUdvE5jfMBKaT38X0AniUuMljHj1WKR3g9a+hZ+kUkK1NF
+      ZDbdpk3tinqnlsNnpNYzcP57z6w4cbv/qzJg0SggvkRbHyqrLQ6eaNVbyA7uQDZR
+      1rr85s6h01X7Du55Ge//9fFF5H442Cu0yarerhdYOsxJ8ij7L/onLsvlCkTz0mp+
+      eIUeTOEB2DaRlEfTDPcXFwY5x804kR8IdVXqz0pWkbbuX9Lib/K/sLlERk9x7g3K
+      g4kVbLuS53wqFDKpd3vn5cYfyn0aZs/QxezL9gfYv951AtGLZwjLLMkhYnl455+i
+      oThmzqTQgKjT5zngggOSsBvknUPaOXigF/Un5MFvKahhlSBUqyJkwWnr1xNHIcVz
+      D5+JNxwrPkxFpQPkalzogW6+h2WP5O7etqmHOlMszU9NMpN915w3sEFkJbIpbjGn
+      eFGkHWMRuoOHmIFupfGaNnQujQTpZ5mQK/DUqCMiuVnSuhtymro1c1o99wE8Uaby
+      eYYyFBmD2ndMjf1lxive8tKUyL+qr92ZLM020cLkGrXSHlV0j02IC+ZykhTajRGF
+      GYzlU8IiQpDRQGj3
+      -----END CERTIFICATE-----
+  kind: ConfigMap
+  metadata:
+    annotations:
+      kubernetes.io/description: Contains a CA bundle that can be used to verify the
+        kube-apiserver when using internal endpoints such as the internal service
+        IP or kubernetes.default.svc. No other usage is guaranteed across distributions
+        of Kubernetes clusters.
+    creationTimestamp: "2026-11-29T22:47:33Z"
+    name: kube-root-ca.crt
+    namespace: default
+    resourceVersion: "658"
+    uid: 51957fa3-4aec-49ae-8e07-47e0b65e102d
+- apiVersion: v1
+  data:
+    init.sql: |
+      CREATE DATABASE IF NOT EXISTS db;
+      USE db;
+      CREATE TABLE IF NOT EXISTS grades (
+          id INT AUTO_INCREMENT PRIMARY KEY,
+          student_id VARCHAR(32) NOT NULL,
+          course_code VARCHAR(32) NOT NULL,
+          score DECIMAL(5, 2) NOT NULL,
+          recorded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+          INDEX idx_course_code (course_code)
+      );
+      INSERT INTO grades (student_id, course_code, score) VALUES
+          ('A01000001', 'ACIT3495', 85.50),
+          ('A01000002', 'ACIT3495', 92.00),
+          ('A01000003', 'COMP3855', 78.00);
+  kind: ConfigMap
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"v1","data":{"init.sql":"CREATE DATABASE IF NOT EXISTS db;\nUSE db;\nCREATE TABLE IF NOT EXISTS grades (\n    id INT AUTO_INCREMENT PRIMARY KEY,\n    student_id VARCHAR(32) NOT NULL,\n    course_code VARCHAR(32) NOT NULL,\n    score DECIMAL(5, 2) NOT NULL,\n    recorded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\n    INDEX idx_course_code (course_code)\n);\nINSERT INTO grades (student_id, course_code, score) VALUES\n    ('A01000001', 'ACIT3495', 85.50),\n    ('A01000002', 'ACIT3495', 92.00),\n    ('A01000003', 'COMP3855', 78.00);\n"},"kind":"ConfigMap","metadata":{"annotations":{},"name":"mysql-initdb","namespace":"default"}}
+    creationTimestamp: "2026-11-29T23:10:03Z"
+    name: mysql-initdb
+    namespace: default
+    resourceVersion: "7663"
+    uid: 2ee35948-33be-4327-8d12-48aff5acf502
+- apiVersion: v1
+  data:
+    HASH_SALT: NmI0Yjg0MjllM2E0YmM0NTdhZjE5YmQ2NTNkZTVjZTU=
+    MONGO_INITDB_ROOT_PASSWORD: YWNpdDM0OTU=
+    MYSQL_PASSWORD: YWNpdDM0OTU=
+    SESSION_SECRET: c3VwZXItc2VjcmV0LWs4cy1zZXNzaW9uLWtleS0zNDk1
+  kind: Secret
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"v1","kind":"Secret","metadata":{"annotations":{},"name":"app-secrets","namespace":"default"},"stringData":{"HASH_SALT":"6b4b8429e3a4bc457af19bd653de5ce5","MONGO_INITDB_ROOT_PASSWORD":"acit3495","MYSQL_PASSWORD":"acit3495","SESSION_SECRET":"super-secret-k8s-session-key-3495"},"type":"Opaque"}
+    creationTimestamp: "2026-11-29T23:10:03Z"
+    name: app-secrets
+    namespace: default
+    resourceVersion: "7661"
+    uid: 9d32a257-671c-4d99-85c1-2ceb7e7bc568
+  type: Opaque
+- apiVersion: v1
+  kind: PersistentVolumeClaim
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"v1","kind":"PersistentVolumeClaim","metadata":{"annotations":{},"name":"mongo-pvc","namespace":"default"},"spec":{"accessModes":["ReadWriteOnce"],"resources":{"requests":{"storage":"1Gi"}}}}
+      pv.kubernetes.io/bind-completed: "yes"
+      pv.kubernetes.io/bound-by-controller: "yes"
+      volume.beta.kubernetes.io/storage-provisioner: disk.csi.azure.com
+      volume.kubernetes.io/selected-node: aks-agentpool-98571389-vmss000000
+      volume.kubernetes.io/storage-provisioner: disk.csi.azure.com
+    creationTimestamp: "2026-11-29T23:10:03Z"
+    finalizers:
+    - kubernetes.io/pvc-protection
+    name: mongo-pvc
+    namespace: default
+    resourceVersion: "7866"
+    uid: 4ce00c8a-7bff-4a2f-9216-3466063796a0
+  spec:
+    accessModes:
+    - ReadWriteOnce
+    resources:
+      requests:
+        storage: 1Gi
+    storageClassName: default
+    volumeMode: Filesystem
+    volumeName: pvc-4ce00c8a-7bff-4a2f-9216-3466063796a0
+  status:
+    accessModes:
+    - ReadWriteOnce
+    capacity:
+      storage: 1Gi
+    phase: Bound
+- apiVersion: v1
+  kind: PersistentVolumeClaim
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"v1","kind":"PersistentVolumeClaim","metadata":{"annotations":{},"name":"mysql-pvc","namespace":"default"},"spec":{"accessModes":["ReadWriteOnce"],"resources":{"requests":{"storage":"1Gi"}}}}
+      pv.kubernetes.io/bind-completed: "yes"
+      pv.kubernetes.io/bound-by-controller: "yes"
+      volume.beta.kubernetes.io/storage-provisioner: disk.csi.azure.com
+      volume.kubernetes.io/selected-node: aks-agentpool-98571389-vmss000001
+      volume.kubernetes.io/storage-provisioner: disk.csi.azure.com
+    creationTimestamp: "2026-11-29T23:10:03Z"
+    finalizers:
+    - kubernetes.io/pvc-protection
+    name: mysql-pvc
+    namespace: default
+    resourceVersion: "7715"
+    uid: d325554e-6bf8-49a6-98f1-8190fe059f93
+  spec:
+    accessModes:
+    - ReadWriteOnce
+    resources:
+      requests:
+        storage: 1Gi
+    storageClassName: default
+    volumeMode: Filesystem
+    volumeName: pvc-d325554e-6bf8-49a6-98f1-8190fe059f93
+  status:
+    accessModes:
+    - ReadWriteOnce
+    capacity:
+      storage: 1Gi
+    phase: Bound
+kind: List
+metadata:
+  resourceVersion: ""
